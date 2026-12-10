@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vercel
+.env*
+*.local
+.clasp*
+private-assets/
+tmp/
+*.log
+*.pem
+*.key

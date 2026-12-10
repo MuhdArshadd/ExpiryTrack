@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="780" viewBox="0 0 540 780" role="img" aria-labelledby="title desc">
+<title id="title">Telegram test message example</title><desc id="desc">Anonymous illustration of a product reminder and an empty-stock update, using fictional data.</desc>
+<rect width="540" height="780" rx="22" fill="#e5f0e8"/><path d="M22 0H518Q540 0 540 22V86H0V22Q0 0 22 0" fill="#14563f"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="28" y="37" fill="white" font-size="22" font-weight="700">ExpiryTrack demo bot</text><text x="28" y="63" fill="#c9efda" font-size="14">ILLUSTRATION / FICTIONAL DATA</text>
+<rect x="22" y="108" width="496" height="388" rx="18" fill="white"/>
+<text x="42" y="142" fill="#176c51" font-size="16" font-weight="700">ExpiryTrack</text>
+<g fill="#19362e" font-size="18"><text x="42" y="176">[TEST PREVIEW]</text><text x="42" y="205" font-weight="700">Monthly stock update</text><text x="42" y="249">Expiring within 3 months</text><text x="42" y="286" font-weight="700">Sample Cooling Gel</text><text x="42" y="315">SKU: DEMO-102</text><text x="42" y="344">Expiry: 15/02/2027</text><text x="42" y="373">Stock: 5</text><text x="42" y="427">Over 3 months, up to 6 months</text><text x="42" y="456">None</text></g>
+<rect x="22" y="518" width="496" height="188" rx="18" fill="white"/>
+<text x="42" y="551" fill="#176c51" font-size="16" font-weight="700">ExpiryTrack</text><g fill="#19362e" font-size="18"><text x="42" y="585">[TEST PREVIEW]</text><text x="42" y="617" font-weight="700">Monthly stock update</text><text x="42" y="650">No active stock is recorded.</text><text x="42" y="680">Add or update your inventory.</text></g>
+<text x="270" y="747" text-anchor="middle" fill="#466657" font-size="14">Layout example - no messages are sent.</text></g></svg>

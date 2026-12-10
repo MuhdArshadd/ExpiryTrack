@@ -1,0 +1,9 @@
+.git
+node_modules
+private-assets
+tmp
+.env*
+.clasp*
+*.log
+AGENTS.md
+docs
